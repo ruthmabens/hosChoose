@@ -1,9 +1,9 @@
-# Scrolling Image View
+# gfwhosts
 
 An Android view for displaying repeated continuous side scrolling images. This can be used to create a parallax animation effect.
 
 ## Example
-![Example](https://raw.githubusercontent.com/Q42/AndroidScrollingImageView/master/preview.gif)
+![Example](https://raw.githubusercontent.com/Q42/gfwhosts/master/preview.gif)
 
 ##Installation
 *Step 1.* Add the JitPack repository to your build file
@@ -16,14 +16,14 @@ repositories {
 *Step 2.* Add the dependency in the form
 ```gradle
 dependencies {
-    compile 'com.github.Q42:AndroidScrollingImageView:1.2'
+    compile 'com.github.Q42:gfwhosts:1.2'
 }
 ```
 
 ## Sample app
 Please see the sample app for some examples
 
-![Sample App](https://raw.githubusercontent.com/Q42/AndroidScrollingImageView/master/sample_app.png)
+![Sample App](https://raw.githubusercontent.com/Q42/gfwhosts/master/sample_app.png)
 
 ## Usage
 In your Android layout file add:
